@@ -1,0 +1,12 @@
+{
+  "name": "fazo-gilam-bot",
+  "version": "1.0.0",
+  "description": "Fazo Gilam Yuvish Telegram Bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
