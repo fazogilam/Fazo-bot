@@ -179,7 +179,7 @@ async function processUpdate(update) {
         time: Date.now(),
         status: "new",
         by: "telegram",
-        note: "Telegram orqali buyurtma qabul qilindi"
+        note: "Telegram orqali keldi, kuryer yo'lda"
       }]
     };
     
